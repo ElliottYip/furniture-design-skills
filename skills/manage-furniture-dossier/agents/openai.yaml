@@ -1,0 +1,4 @@
+interface:
+  display_name: "家具版本与证据管理"
+  short_description: "联动五技能保存参考、模型与检查依赖并识别过期截图和报告"
+  default_prompt: "使用 $manage-furniture-dossier 按输入三视图驱动的 Blender 联动协议完成本次范围内的工作，保留参考与可核查的模型证据。"

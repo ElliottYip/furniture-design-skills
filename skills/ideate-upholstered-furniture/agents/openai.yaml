@@ -1,0 +1,4 @@
+interface:
+  display_name: "家具设计与多视图参考"
+  short_description: "准备同款图像、局部轮廓、相机假设与可测量的家具形状约束"
+  default_prompt: "使用 $ideate-upholstered-furniture 按输入三视图驱动的 Blender 联动协议完成本次范围内的工作，保留参考与可核查的模型证据。"

@@ -1,0 +1,35 @@
+{
+  "snapshot_date": "2026-10-10",
+  "entries": [
+    {
+      "skill": "design-upholstered-furniture",
+      "source_skill_sha256": "eecb6fd6fc5fc310cbddbbeff930704cbd9cf5944f9e1fe5183babc2c921ede7",
+      "snapshot_date": "2026-10-10",
+      "file_count": 2
+    },
+    {
+      "skill": "ideate-upholstered-furniture",
+      "source_skill_sha256": "24750822e1b7712f8576c633f3167431854ecd73f780bf436b136cf1b69ca7ae",
+      "snapshot_date": "2026-10-10",
+      "file_count": 4
+    },
+    {
+      "skill": "develop-furniture-geometry",
+      "source_skill_sha256": "fac67b911455c6dffd04403ec46f1acc4cb907f54c3a98c287ae39f950ad8838",
+      "snapshot_date": "2026-10-10",
+      "file_count": 14
+    },
+    {
+      "skill": "engineer-upholstery-patterns",
+      "source_skill_sha256": "a58b5abfb6ab2554dfff1f0eb0d85ebfb2cd57207a2d66c737a95e56fba824e3",
+      "snapshot_date": "2026-10-10",
+      "file_count": 4
+    },
+    {
+      "skill": "manage-furniture-dossier",
+      "source_skill_sha256": "27685ee11f303be1f04c3f40571de530309dc02add3983a7edf144914873efce",
+      "snapshot_date": "2026-10-10",
+      "file_count": 4
+    }
+  ]
+}

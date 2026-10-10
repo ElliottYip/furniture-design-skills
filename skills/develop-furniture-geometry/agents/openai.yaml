@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 家具直接建模"
+  short_description: "用可编辑曲面直接构造家具并检查多视图比例、真实尺度与三角网格"
+  default_prompt: "使用 $develop-furniture-geometry 按输入三视图驱动的 Blender 联动协议完成本次范围内的工作，保留参考与可核查的模型证据。"

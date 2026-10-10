@@ -1,0 +1,4 @@
+interface:
+  display_name: "家具布料与展开诊断"
+  short_description: "制作真实布料表面并区分UV展开、几何失真和生产纸样交接"
+  default_prompt: "使用 $engineer-upholstery-patterns 按输入三视图驱动的 Blender 联动协议完成本次范围内的工作，保留参考与可核查的模型证据。"
