@@ -7,6 +7,8 @@ metadata:
 
 # Blender 家具直接建模
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). A dated live evaluation of the image model used for input views is pending.
+
 读取 [建模与验收协议](references/modeling-contract.md) 和需要的 [规格字段](references/spec-schema.md)。与其他四个 skill 共用 [项目协议](../manage-furniture-dossier/references/project-contract.md)。禁止加载旧腾讯/混元流程作为默认依赖。
 
 ## 固定的 imagen 输入与展示要求

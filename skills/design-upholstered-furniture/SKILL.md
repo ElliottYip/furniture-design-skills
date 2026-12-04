@@ -7,6 +7,8 @@ metadata:
 
 # 家具设计与 Blender 直接建模总控
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). A dated live evaluation of the image model used for input views is pending.
+
 本包版本 `2.2.0-imagen-input`。五个 skill 共用 [项目协议](../manage-furniture-dossier/references/project-contract.md)。首次需要制作或继续文件时读取该协议；纯讨论无需建档。旧 M0–M6 云任务和审批状态机不适用于本包，不调用外部三维生成、拆件或重拓扑模型。
 
 ## 固定的 imagen 输入与展示要求

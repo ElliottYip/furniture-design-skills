@@ -19,3 +19,11 @@ python3 skills/develop-furniture-geometry/scripts/tests/test_input_views.py
 Keep source assets, configuration and review records in a separate directory for each task.
 
 [中文示例](../examples/brief.zh.md) · [English brief](../examples/brief.en.md)
+
+## Blender 回归 · Blender regressions
+
+使用本机 Blender 和空输出目录运行合成夹具。Run the fixture suite with a local Blender executable and an empty output directory.
+
+```sh
+make verify-blender BLENDER=blender OUT_DIR=/tmp/furniture-regression-example
+```

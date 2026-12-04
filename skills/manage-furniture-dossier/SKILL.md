@@ -7,6 +7,8 @@ metadata:
 
 # 家具项目版本与证据
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). A dated live evaluation of the image model used for input views is pending.
+
 本包共享版本 `2.2.0-imagen-input`。读 [项目协议](references/project-contract.md)。一个项目只使用一个 `project.json`；此工具不编排旧 M0–M6 阶段、不提交外部三维任务、不模拟人工工程批准。
 
 ## 固定的 imagen 输入与展示要求
