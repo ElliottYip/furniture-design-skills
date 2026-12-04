@@ -7,6 +7,8 @@ metadata:
 
 # 家具布料、面套与展开
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). A dated live evaluation of the image model used for input views is pending.
+
 接收稳定 part IDs、模型、材料分区与参考约束。读取 [布料用途与展开](references/cloth-contract.md)。共享 [项目协议](../manage-furniture-dossier/references/project-contract.md)。视觉或 UV 任务无需先取得旧 Gate S；生产纸样另行满足专业输入。
 
 ## 固定的 imagen 输入与展示要求

@@ -7,6 +7,8 @@ metadata:
 
 # 家具设计与参考约束
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). A dated live evaluation of the image model used for input views is pending.
+
 先区分新设计与按图复刻。新设计可使用宿主 `image_gen`，遵循 imagegen 技能；已有图以保留款式为先。无需外部三维生成服务。
 
 ## 固定的 imagen 输入与展示要求

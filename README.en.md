@@ -1,5 +1,7 @@
 # Furniture Design Skills
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`62a261d`). **Engineering check** 2026-12-03 (Los Angeles), covering CPU regression tests for input views and geometric constraints. Run `make verify` at the repository root. A dated live evaluation of the image model used for input views is pending.
+
 A five-skill workflow connecting furniture references, construction drawings, Blender geometry, upholstery checks and project handoff. Shared records keep design inputs and model outputs traceable.
 
 [中文](README.md) · **English**
